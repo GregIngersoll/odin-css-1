@@ -1,1 +1,24 @@
-/* Add CSS Styling */
+
+
+.pink_background {
+    background-color: #FFB6C1;
+}
+
+.p_fonts {
+    font-family:"Verdana", "DehaVu Sans", "sands-serif";
+}
+
+#oneID {
+    color: #0000FF;
+    font-size: 36px;
+}
+
+#twoID {
+    font-size: 24px;
+}
+
+#threeID {
+    font-size: 24px;
+    font-weight: bold;
+    background-color: #92EE92;
+}
